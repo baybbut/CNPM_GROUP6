@@ -29,7 +29,7 @@ Khi bảo vệ, hãy bắt đầu từ thao tác của khách, chỉ ra hàm nh�
 | Sửa danh mục, xác nhận lịch trưng bày | [Catalog.jsx](`Catalog.jsx L140`) · [schedule](`catalog-rules.cjs L108`) · [Kiểm tra lịch khi lưu](`catalog.cjs L362`) | Kiểm tra đầu vào, quyền quản trị, điều kiện công bố và lịch chồng nhau. |
 | Đăng nhập và đổi ngôn ngữ Admin | [AdminGate](`AdminAuth.jsx L38`) · [identity](`activity.cjs L133`) · [AdminLanguageProvider](`AdminLanguage.jsx L21`) | Cookie nhận diện phiên. Ngôn ngữ giao diện được lưu bằng khóa `muses-admin-language`. |
 | Lượt xem, quét, nghe và báo cáo | [ActivityTracker](`ActivityTracker.jsx L4`) · [trackQRLanding](`activity.mjs L92`) · [useReport](`Analytics.jsx L42`) · [API báo cáo](`activity.cjs L297) | Phân biệt một khách mở mã, bấm nghe và tiếp tục ở lại trang. |
-
+| Thêm một ngôn ngữ mới | (`contentLanguages.mjs t`)
 <a id="luong"></a>
 
 ## 2. Từ thao tác đến kết quả
